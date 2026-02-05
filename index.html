@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Portafolio Profesional Completo - Zuggeits Meriño</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "accent": "#2563eb",
+            "background-light": "#ffffff",
+            "background-dark": "#0a0c10",
+          },
+          fontFamily: {
+            "sans": ["Inter", "sans-serif"]
+          },
+          animation: {
+            'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          }
+        },
+      },
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer base {
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        @apply bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased transition-colors duration-300;
+      }
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .timeline-line::before {
+      content: '';
+      @apply absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-slate-200 dark:bg-slate-800 -translate-x-1/2;
+    }
+  </style>
+</head>
+<body class="font-sans">
+<div class="relative flex min-h-screen flex-col">
+  <header class="fixed top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-primary rounded flex items-center justify-center text-white">
+          <span class="material-symbols-outlined text-xl">code</span>
+        </div>
+        <span class="font-bold text-lg tracking-tight">Zuggeits <span class="text-primary">Meriño</span></span>
+      </div>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a class="hover:text-primary transition-colors" href="#hero">Sobre mí</a>
+        <a class="hover:text-primary transition-colors" href="#experience">Experiencia</a>
+        <a class="hover:text-primary transition-colors" href="#education">Educación</a>
+        <a class="hover:text-primary transition-colors" href="#contact">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" id="theme-toggle">
+          <span class="material-symbols-outlined block dark:hidden">dark_mode</span>
+          <span class="material-symbols-outlined hidden dark:block">light_mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="flex-1">
+    <section class="min-h-screen flex items-center pt-16 border-b border-slate-100 dark:border-slate-900" id="hero">
+      <div class="max-w-7xl mx-auto w-full px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center py-20">
+        <div class="order-2 lg:order-1 reveal">
+          <span class="inline-block py-1 px-3 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-wider uppercase mb-6">Full Stack Developer &amp; Técnico Jurídico</span>
+          <h1 class="text-4xl lg:text-6xl font-black leading-tight mb-8 tracking-tight">
+            Zuggeits Marjorie <span class="text-primary">Meriño Ramírez</span>
+          </h1>
+          <div class="space-y-6 text-base md:text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed">
+            <p>
+              Profesional multidisciplinaria con una sólida base en el ámbito jurídico, poseo conocimientos avanzados en legislación <strong>laboral, civil y penal</strong>. Mi trayectoria se caracteriza por la precisión analítica y el rigor procedimental.
+            </p>
+            <p>
+              Actualmente, he evolucionado mi carrera hacia la tecnología, formándome como <strong>Desarrolladora de Software</strong> a través de programas de alto impacto con <strong>Talento Digital y Alura Latam</strong>. Domino el ecosistema de Python y Java, aplicando la lógica jurídica a la arquitectura de sistemas eficientes.
+            </p>
+          </div>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a class="px-8 py-4 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-all shadow-lg shadow-primary/20" href="#experience">Explorar Trayectoria</a>
+            <a class="px-8 py-4 bg-slate-100 dark:bg-slate-800 font-bold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-all border border-slate-200 dark:border-slate-700" href="#contact">Contacto Directo</a>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 relative reveal" style="transition-delay: 200ms;">
+          <div class="aspect-square rounded-2xl overflow-hidden shadow-2xl relative z-10 border-4 border-white dark:border-slate-800">
+            <img alt="Zuggeits Meriño" class="w-full h-full object-cover" src="./image/perfil.jpg"/>
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-primary/10 rounded-full blur-3xl -z-10"></div>
+          <div class="absolute -top-10 -left-10 w-48 h-48 bg-primary/20 rounded-full blur-3xl -z-10"></div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24 bg-slate-50 dark:bg-slate-900/30" id="experience">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-sm font-bold text-primary tracking-[0.2em] uppercase mb-4">Cronología Profesional</h2>
+          <p class="text-3xl md:text-4xl font-black text-slate-900 dark:text-white">Experiencia Laboral Detallada</p>
+        </div>
+        <div class="relative timeline-line">
+          <div class="space-y-16">
+            <div class="relative flex flex-col md:flex-row items-center reveal">
+              <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md border border-slate-100 dark:border-slate-700 max-w-md w-full hover:border-primary/50 transition-all">
+                  <h3 class="font-bold text-lg text-primary">Técnico de Soporte Informático y Analista de Sistemas</h3>
+                  <p class="font-semibold text-slate-700 dark:text-slate-300">Sonda</p>
+                  <p class="text-sm text-slate-500 mt-2 italic">Soporte técnico especializado y gestión de incidentes críticos.</p>
+                </div>
+              </div>
+              <div class="absolute left-4 md:left-1/2 w-8 h-8 bg-primary rounded-full border-4 border-white dark:border-background-dark -translate-x-1/2 z-10"></div>
+              <div class="md:w-1/2 md:pl-12 order-1 md:order-2">
+                <span class="text-slate-500 font-bold text-sm">TECNOLOGIA</span>
+              </div>
+            </div>
+            <div class="relative flex flex-col md:flex-row items-center reveal">
+              <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 md:text-right order-1">
+                <span class="text-slate-500 font-bold text-sm">GESTIÓN PÚBLICA</span>
+              </div>
+              <div class="absolute left-4 md:left-1/2 w-8 h-8 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-background-dark -translate-x-1/2 z-10"></div>
+              <div class="md:w-1/2 md:pl-12 order-2 mt-6 md:mt-0">
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md border border-slate-100 dark:border-slate-700 max-w-md w-full hover:border-primary/50 transition-all">
+                  <h3 class="font-bold text-lg text-primary">Asistente Administrativo</h3>
+                  <p class="font-semibold text-slate-700 dark:text-slate-300">Ilustre Municipalidad de Rengo</p>
+                  <p class="text-sm text-slate-500 mt-2">Apoyo en procesos jurídicos municipales y atención ciudadana.</p>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex flex-col md:flex-row items-center reveal">
+              <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md border border-slate-100 dark:border-slate-700 max-w-md w-full">
+                  <h3 class="font-bold text-lg text-primary">Cajera Bancaria &amp; Adm.</h3>
+                  <p class="font-semibold text-slate-700 dark:text-slate-300">Activo Chile / Fundación Integra</p>
+                  <p class="text-sm text-slate-500 mt-2">Manejo de valores, conciliaciones y administración financiera.</p>
+                </div>
+              </div>
+              <div class="absolute left-4 md:left-1/2 w-8 h-8 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-background-dark -translate-x-1/2 z-10"></div>
+              <div class="md:w-1/2 md:pl-12 order-1 md:order-2">
+                <span class="text-slate-500 font-bold text-sm">FINANZAS</span>
+              </div>
+            </div>
+            <div class="relative flex flex-col md:flex-row items-center reveal">
+              <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 md:text-right order-1">
+                <span class="text-slate-500 font-bold text-sm">OPERACIONES</span>
+              </div>
+              <div class="absolute left-4 md:left-1/2 w-8 h-8 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-background-dark -translate-x-1/2 z-10"></div>
+              <div class="md:w-1/2 md:pl-12 order-2 mt-6 md:mt-0">
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md border border-slate-100 dark:border-slate-700 max-w-md w-full">
+                  <h3 class="font-bold text-lg text-primary">Encuestadora &amp; Ventas y Asesoria</h3>
+                  <p class="font-semibold text-slate-700 dark:text-slate-300">INE / Falabella</p>
+                  <p class="text-sm text-slate-500 mt-2">Levantamiento de datos estadísticos y gestión comercial.</p>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex flex-col md:flex-row items-center reveal">
+              <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md border border-slate-100 dark:border-slate-700 max-w-md w-full">
+                  <h3 class="font-bold text-lg text-primary">Adm. de Salud &amp; Servicio</h3>
+                  <p class="font-semibold text-slate-700 dark:text-slate-300">Hospital de Rengo / Teleperformance</p>
+                  <p class="text-sm text-slate-500 mt-2">Gestión de fichas médicas y atención al cliente internacional.</p>
+                </div>
+              </div>
+              <div class="absolute left-4 md:left-1/2 w-8 h-8 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-background-dark -translate-x-1/2 z-10"></div>
+              <div class="md:w-1/2 md:pl-12 order-1 md:order-2">
+                <span class="text-slate-500 font-bold text-sm">SERVICIOS</span>
+              </div>
+            </div>
+            <div class="relative flex flex-col md:flex-row items-center reveal">
+              <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 md:text-right order-1">
+                <span class="text-slate-500 font-bold text-sm">LEGADO COMERCIAL</span>
+              </div>
+              <div class="absolute left-4 md:left-1/2 w-8 h-8 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-white dark:border-background-dark -translate-x-1/2 z-10"></div>
+              <div class="md:w-1/2 md:pl-12 order-2 mt-6 md:mt-0">
+                <div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-md border border-slate-100 dark:border-slate-700 max-w-md w-full">
+                  <h3 class="font-bold text-lg text-primary">Roles Operativos Diversos</h3>
+                  <p class="font-semibold text-slate-700 dark:text-slate-300">Cugat / Walmart Chile / Express de Santiago / Postal Service</p>
+                  <p class="text-sm text-slate-500 mt-2">Experiencia consolidada en logística, retail y distribución postal.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24" id="education">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+          <div class="lg:col-span-5 reveal">
+            <h2 class="text-sm font-bold text-primary tracking-[0.2em] uppercase mb-4">Formación</h2>
+            <h3 class="text-4xl font-black mb-10">Trayectoria Académica</h3>
+            <div class="space-y-8">
+              <div class="relative pl-8 border-l-2 border-primary/20">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary"></div>
+                <span class="text-xs font-bold text-primary">2025 - 2026</span>
+                <h4 class="text-xl font-bold">Desarrollo Backend &amp; Software</h4>
+                <p class="text-sm font-medium mb-2">Talento Digital / Oracle NEXT Education (Alura)</p>
+                <p class="text-slate-600 dark:text-slate-400 text-sm italic">Especialización en Java, Spring Boot y Python.</p>
+              </div>
+              <div class="relative pl-8 border-l-2 border-primary/20">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-400"></div>
+                <span class="text-xs font-bold text-slate-500">2016 - 2019</span>
+                <h4 class="text-xl font-bold">Técnico Superior Jurídico</h4>
+                <p class="text-sm font-medium mb-2">Instituto Profesional IACC</p>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">Formación experta en derecho y gestión administrativa.</p>
+              </div>
+              <div class="relative pl-8 border-l-2 border-primary/20">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-400"></div>
+                <span class="text-xs font-bold text-slate-500">2023</span>
+                <h4 class="text-xl font-bold">Cajero Bancario</h4>
+                <p class="text-sm font-medium mb-2">Certificación Profesional</p>
+              </div>
+              <div class="relative pl-8 border-l-2 border-primary/20">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-400"></div>
+                <span class="text-xs font-bold text-slate-500">1992 - 1995</span>
+                <h4 class="text-xl font-bold">Educación Media</h4>
+                <p class="text-sm font-medium">Liceo Comercial San Jose, Maipú</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-7 reveal" style="transition-delay: 200ms;">
+            <h3 class="text-2xl font-black mb-8 flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary">verified_user</span>
+              Certificaciones &amp; Stack Tecnológico
+            </h3>
+            <div class="flex flex-wrap gap-3 mb-12">
+<span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold flex items-center gap-2">
+<img alt="Java" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt0V8z5XkcKr-cdSOUdl2Lq93R4bbbfVHXvVRh5AqhXRszppY6ZiKluSqv6H8p5sADqfo7ei_T3HPWjrHVBeZtNTGqNT037zyGHQMxJNDATpi_x265aA6-XIp9jOa33Fat_N9ygM2hwIApV_1g6dFOIL3JFd0Qqwa-yvR2xhgEjCNk5yM_iBZSulRxolXvKkerujqnZ6dxlFLYTseVN8dXGPuE5Ge5c6__ruovxlB1B28y89BI5WHG8nVAdzgLy5bSz4Wbqr29uU8"/> Java Backend
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold flex items-center gap-2">
+<img alt="Python" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG279OIBWu2sVe37VEHo2k-omf_ZfwHHY8NiPP8zjZwbXb-CDnNKph01WIKuOswik-4mhc-6hNPFeQUqlOL4Tdc9Y7IACTB-COGgn_b6PPPIjm7mix7kkYwbuS7YSSDPXWnqIOAUEhs3Yx_SSXSY_4tXt-I1PC_NwNmAK-e4-oGtp10EMF7solZHFJoeOoYC8LUq_DcaF4suyYPCd9kvCkQEMV7hDtMWKBu5uPnfOq_GK0Ks3JJ3oBroQ-xD9JiUyawW5q5O45CKE"/> Python Developer
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold flex items-center gap-2">
+<img alt="JS" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfgez1MM7SYDDk1O72opHzLU3JUGbBHxtfp-Tc2498dr5zlO3DIppNIfqO9heMOMOn-nPH35OmMIVlLm9zhkKbR5DOlO9WtPNi-XWW7bXgF08jCwFQHNqkc53y-VTDNP0M2aDcZ9IfuHbSZUFz1glHNOImpDHKVLmYcifpgA53aJ3_P_yo6NvyMXTCDsgth91VOLeiCb3j3BpoFSagUG9U2jQOTrngSGPz1Yk5WhBb3TV6cbGgi3II0wOxGbGqnzXi61fYuGIoB58"/> JavaScript
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold flex items-center gap-2">
+<img alt="Git" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANwE22busA_NV23pPa3nHJAUGSVtjM1bWxHP1Nyj_3-7guQDFrUC8_X7ZPtYH8O0cLYgWk-Oc_5v94qAxNFQPYVRCq8ijgUba0q-tMIicT7xutOzOVGRve7BdWBwoQdzOFOGTp34EKlSgaIBMXJV9rNfsEcZtTj1YL70yxpQBpytdeG5FYVWLB73npJm303X_kDPPQt37NEaHPZTepqG7jyakldLWSSgIbcUEvvJU6tfaU_GefU3Y5WGD-hV7qF4jBnQIkGdJKQP8"/> Git &amp; GitHub
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold">
+                                    Lógica de Programación
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold">
+                                    HTML5 / CSS3
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold">
+                                    Inteligencia Artificial (IA)
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold">
+                                    Operador Grúa Horquilla
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold">
+                                    Cajero Bancario Certificado
+                                </span>
+              <span class="px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-sm font-semibold">
+                                    SQL &amp; Bases de Datos
+                                </span>
+            </div>
+            <div class="bg-slate-50 dark:bg-slate-800/50 p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
+              <h5 class="font-black text-lg mb-4 text-slate-800 dark:text-white">Competencias Destacadas</h5>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <li class="flex items-center gap-3 text-sm">
+                  <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+                  Legislación Laboral y Procedimientos
+                </li>
+                <li class="flex items-center gap-3 text-sm">
+                  <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+                  Desarrollo de Software Riguroso
+                </li>
+                <li class="flex items-center gap-3 text-sm">
+                  <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+                  Gestión de Bases de Datos
+                </li>
+                <li class="flex items-center gap-3 text-sm">
+                  <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+                  Atención al Cliente y Resolución
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24 bg-slate-900 text-white" id="contact">
+      <div class="max-w-4xl mx-auto px-6 reveal">
+        <div class="text-center mb-16">
+          <h2 class="text-sm font-bold text-primary tracking-[0.2em] uppercase mb-4">Contacto</h2>
+          <h3 class="text-4xl font-black mb-6">¿Interesado en mi perfil?</h3>
+          <p class="text-slate-400 text-lg">Estoy disponible para nuevos desafíos profesionales en Rengo y alrededores, o proyectos remotos de desarrollo.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="space-y-8">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined">mail</span>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-500 uppercase tracking-tighter">Email</p>
+                <p class="text-lg font-medium">zuggydev@gmail.com</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined">call</span>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-500 uppercase tracking-tighter">Teléfono</p>
+                <p class="text-lg font-medium">+56 941486051</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined">location_on</span>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-500 uppercase tracking-tighter">Ubicación</p>
+                <p class="text-lg font-medium">Rengo, Chile</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+            <form class="space-y-4">
+              <div>
+                <input class="w-full bg-slate-900 border-slate-700 rounded-lg p-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-white" placeholder="Tu Nombre" type="text"/>
+              </div>
+              <div>
+                <input class="w-full bg-slate-900 border-slate-700 rounded-lg p-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-white" placeholder="Tu Email" type="email"/>
+              </div>
+              <div>
+                <textarea class="w-full bg-slate-900 border-slate-700 rounded-lg p-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-white" placeholder="Mensaje..." rows="4"></textarea>
+              </div>
+              <button class="w-full py-4 bg-primary text-white font-black rounded-lg hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">Enviar Solicitud</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="py-12 bg-slate-900 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="flex items-center justify-center gap-2 mb-6">
+        <div class="w-6 h-6 bg-primary rounded flex items-center justify-center text-white text-[10px]">
+          <span class="material-symbols-outlined text-xs">code</span>
+        </div>
+        <span class="font-bold text-white tracking-tight">Zuggeits <span class="text-primary text-xs italic">Meriño Ramírez</span></span>
+      </div>
+      <p class="text-slate-500 text-xs">© 2026. Todos los derechos reservados. Diseñado bajo estándares de excelencia.</p>
+    </div>
+  </footer>
+</div>
+<script>
+  const themeToggle = document.getElementById('theme-toggle');
+  themeToggle.addEventListener('click', () => {
+    document.documentElement.classList.toggle('dark');
+  });
+  const revealElements = document.querySelectorAll('.reveal');
+  const revealOnScroll = () => {
+    revealElements.forEach(el => {
+      const elementTop = el.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+      if (elementTop < windowHeight * 0.85) {
+        el.classList.add('active');
+      }
+    });
+  };
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+</script>
+
+</body></html>
